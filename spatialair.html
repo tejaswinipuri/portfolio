@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SpatialAir Intelligence Platform — Tejaswini Puri</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Case study: SpatialAir Intelligence Platform, a spatial intelligence platform that turns indoor air monitoring into a visual, data-driven control experience.">
+  <link rel="preload" href="fonts/plus-jakarta-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<!-- Icon sprite: one consistent 24px line family -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3c.6 4.6 3.4 7.4 8 8-4.6.6-7.4 3.4-8 8-.6-4.6-3.4-7.4-8-8 4.6-.6 7.4-3.4 8-8Z"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2.8 20 7v10l-8 4.2L4 17V7l8-4.2Z"/><path d="M4 7l8 4.2L20 7M12 11.2v10"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.8 6.5-5.8s5.9 2.2 6.5 5.8"/><path d="M15 4.7a3.5 3.5 0 0 1 0 6.6M17.6 14.6c2.1.7 3.5 2.6 3.9 5.4"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 6a5 5 0 0 0-3 9c.6.5 1 1.2 1 2h4c0-.8.4-1.5 1-2a5 5 0 0 0-3-9Z"/><path d="M12 1.5V3M4.2 4.2l1.1 1.1M19.8 4.2l-1.1 1.1M1.5 11H3M21 11h1.5"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M10 4c.7 4.7 3.3 7.3 8 8-4.7.7-7.3 3.3-8 8-.7-4.7-3.3-7.3-8-8 4.7-.7 7.3-3.3 8-8Z"/><path d="M19 2v4M17 4h4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-4 3.8-6.5 7.5-6.5s6.7 2.5 7.5 6.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.83-1.75 3.4-1.75 3.64 0 4.24 2.2 4.24 5.07v6.18h-4v-5.48c0-1.31-.03-3-1.83-3-1.83 0-2.12 1.43-2.12 2.9v5.58h-4v-11Z"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ===================== HEADER (shared) ===================== -->
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="index.html" aria-label="Tejaswini Puri — home">
+      <span>Tejaswini Puri</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="index.html#work">Work</a></li>
+      </ul>
+      <a class="btn btn--primary btn--sm" href="assets/Tejaswini-Puri-Resume.pdf" target="_blank" rel="noopener">Resume <svg class="icon icon-arrow-ur" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+      <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+      <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile">
+      <ul>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="index.html#work">Work</a></li>
+      </ul>
+      <a class="btn btn--primary btn--md" href="assets/Tejaswini-Puri-Resume.pdf" target="_blank" rel="noopener">Resume <svg class="icon icon-arrow-ur" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <!-- ===================== 1. PROJECT INTRODUCTION ===================== -->
+  <section class="cs-intro" aria-labelledby="cs-title">
+    <div class="container">
+      <ul class="tag-list reveal" aria-label="Project type">
+        <li class="tag cs-tag">UX/UI</li><li class="tag cs-tag">Web Application</li><li class="tag cs-tag">Spatial Platform</li>
+      </ul>
+      <h1 class="cs-title reveal" id="cs-title" style="--delay:60ms"><span class="cs-title__line">SpatialAir</span> <span class="cs-title__line">Intelligence Platform</span></h1>
+      <p class="cs-lede reveal" style="--delay:120ms">A next-generation spatial intelligence platform that transforms indoor air monitoring into a visual, data-driven control experience. It helps teams monitor environments, manage sensors, and make faster, more informed decisions across multiple buildings.</p>
+      <figure class="cs-frame cs-hero reveal" style="--delay:180ms">
+        <img src="assets/spatialair/hero-laptop-1400.webp"
+             srcset="assets/spatialair/hero-laptop-900.webp 900w, assets/spatialair/hero-laptop-1400.webp 1400w, assets/spatialair/hero-laptop.webp 2180w"
+             sizes="(min-width: 1440px) 1000px, (max-width: 539px) 92vw, 75vw"
+             width="2180" height="1347" fetchpriority="high" decoding="async"
+             alt="SpatialAir Spatial View on a MacBook Pro: an isometric 3D floor plan with sensor and Tatama coverage circles, a device count summary, and the Memorial Hospital – East floor and room panel">
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <!-- ===================== 2. PROBLEM / APPROACH ===================== -->
+    <div class="cs-pair reveal">
+      <section class="cs-block" aria-labelledby="problem-title">
+        <h2 class="cs-h2" id="problem-title">Problem</h2>
+        <p>The existing system was complex, hard to navigate and not scalable for multi-client use.</p>
+        <ul class="cs-list">
+          <li>Confusion between company, building, and model hierarchies.</li>
+          <li>Cognitive overload due to unclear actions.</li>
+          <li>Limited scalability for multi-client expansion.</li>
+          <li>Difficult sensor placement without visual coverage feedback.</li>
+        </ul>
+      </section>
+      <span class="cs-pair__rule" aria-hidden="true"></span>
+      <section class="cs-block" aria-labelledby="approach-title">
+        <h2 class="cs-h2" id="approach-title">Our Approach</h2>
+        <ul class="cs-list">
+          <li>Defined a scalable spatial hierarchy to align digital navigation with real-world structure.</li>
+          <li>Identified workflow friction in action placement and multi-building management.</li>
+          <li>Reduced cognitive load by clarifying actions and simplifying navigation.</li>
+          <li>Enhanced spatial clarity through visual coverage cues and structured interaction patterns.</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- ===================== 3. CHALLENGES / SOLUTIONS ===================== -->
+    <div class="cs-pair reveal">
+      <section class="cs-block" aria-labelledby="challenges-title">
+        <h2 class="cs-h2 cs-h2--accent" id="challenges-title">Challenges</h2>
+        <ul class="cs-list">
+          <li>Derived insights through persona-based secondary research across admins and facility managers.</li>
+          <li>Balanced scalability with simplicity, ensuring multi-client and multi-building architecture without increasing cognitive complexity.</li>
+          <li>Administrators operate across distributed facilities, under operational pressure, often switching between monitoring and editing tasks.</li>
+          <li>Evolved the interface toward a futuristic spatial system while maintaining enterprise trust and clarity.</li>
+        </ul>
+      </section>
+      <span class="cs-pair__rule" aria-hidden="true"></span>
+      <section class="cs-block" aria-labelledby="solutions-title">
+        <h2 class="cs-h2 cs-h2--accent" id="solutions-title">Solutions</h2>
+        <ul class="cs-list">
+          <li>Introduced a structured spatial hierarchy (company → building → model) to prevent navigation confusion and improve scalability.</li>
+          <li>Enabled better spatial decision-making by surfacing coverage visualization and key building context upfront.</li>
+          <li>Simplified navigation through a clear information architecture, with prioritized actions and consistent placement of primary controls.</li>
+          <li>Organized spatial tools and structure panels so users can quickly access, manage, and update buildings without disrupting workflow.</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- ===================== 4. DESIGNED SCREENS ===================== -->
+    <section class="cs-section cs-section--ruled reveal" aria-labelledby="screens-title">
+      <h2 class="cs-h2" id="screens-title">Designed Screens</h2>
+      <figure class="cs-frame cs-gallery__main">
+        <img src="assets/spatialair/designed-screens-1600.webp"
+             srcset="assets/spatialair/designed-screens-1000.webp 1000w, assets/spatialair/designed-screens-1600.webp 1600w, assets/spatialair/designed-screens.webp 2892w"
+             sizes="(min-width: 1440px) 1360px, 94vw"
+             width="2892" height="5498" loading="lazy" decoding="async"
+             alt="SpatialAir designed screens: the spatial workspace with an isometric 3D floor plan, device coverage radius and floor-by-floor device panel; the Spatial Overview accordion of customers and buildings; and the Spatial View with a contextual toolbar shown on device selection">
+      </figure>
+    </section>
+
+    <!-- ===================== 5. RESULTS & IMPACT ===================== -->
+    <section class="cs-section reveal" aria-labelledby="results-title">
+      <h2 class="cs-h2" id="results-title">Results &amp; Impact</h2>
+      <ul class="cs-metrics">
+        <li class="cs-metric"><span class="cs-metric__value">35%</span><span class="cs-metric__label">faster spatial setup</span></li>
+        <li class="cs-metric"><span class="cs-metric__value">40%</span><span class="cs-metric__label">reduction in navigation errors</span></li>
+        <li class="cs-metric"><span class="cs-metric__value">45%</span><span class="cs-metric__label">reduction in cognitive load</span></li>
+      </ul>
+    </section>
+
+    <!-- ===================== 6. PROJECT NAVIGATION ===================== -->
+    <nav class="cs-pager reveal" aria-label="More projects">
+      <a class="cs-pager__link cs-pager__link--prev" href="index.html#project-self-healing">
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-l"/></svg>
+        <span class="cs-pager__title">Previous Project</span>
+        <span class="cs-pager__sub">Self-Healing Agent</span>
+      </a>
+      <span class="cs-pager__rule" aria-hidden="true"></span>
+      <a class="cs-pager__link cs-pager__link--next" href="index.html#project-risk">
+        <span class="cs-pager__title">Next Project</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg>
+        <span class="cs-pager__sub">Risk Intelligence Platform</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <!-- ===================== 7. LET'S WORK TOGETHER ===================== -->
+  <section class="contact cs-contact" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <h2 class="overline reveal" id="contact-title">Let’s work together</h2>
+      <a class="contact__email reveal" href="mailto:tejaswini.puri@gmail.com">tejaswini.puri<wbr><span class="at">@</span>gmail.com</a>
+      <div class="contact__meta reveal">
+        <div class="contact__id">
+          <p class="contact__name">Tejaswini Puri</p>
+          <p class="contact__location">Pune, India</p>
+        </div>
+        <a class="social-link" href="https://www.linkedin.com/in/tejaswini-puri-202115201" target="_blank" rel="noopener noreferrer">
+          <svg class="social-link__logo" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn<span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">© <span data-year>2026</span> Tejaswini Puri</div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

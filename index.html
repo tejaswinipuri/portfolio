@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tejaswini Puri — UX / Product Designer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tejaswini Puri — UX / Product Designer">
+  <meta property="og:description" content="UX/Product Designer turning complex problems into clear, intuitive and meaningful digital experiences.">
+  <meta property="og:image" content="/assets/social-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="description" content="Tejaswini Puri is a UX/Product Designer who enjoys turning complex problems into clear, intuitive and meaningful digital experiences.">
+  <link rel="preload" href="fonts/plus-jakarta-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <style>
+    .cs-thumb{background:var(--color-background)}.cs-thumb img{opacity:.94}
+    .cs-thumb[aria-pressed="true"] img,.cs-thumb:hover img{opacity:1}
+    .cs-hero--wide{margin-top:clamp(32px,3.5vw,48px)}
+    .project-card--mint{--media-a:#DCFCE7;--media-b:#EDE9FE;--accent:var(--color-success);--tilt:1.5deg}
+    .anchor-stub{display:block;height:0;overflow:hidden}
+    .section-head__action{grid-column:-2/-1;justify-self:end;align-self:center;margin-left:auto}
+    .section-head__action .icon{transition:transform var(--motion-standard) var(--motion-ease)}.section-head__action .btn:hover .icon{transform:translateX(3px)}
+    @media (max-width:767px){.section-head__action{grid-column:auto;justify-self:start;margin-left:0}.section-head__action .btn{width:100%;justify-content:center}}
+    /* Whole project card is clickable */
+    .project-card .arrow-link::after{content:"";position:absolute;inset:0;z-index:1}
+    /* View Case Study label hidden; link kept so the whole card still opens the case study */
+    .project-card__footer{margin-top:calc(-1 * var(--space-4));padding:0;height:0}
+    .project-card__footer .arrow-link{min-height:0;height:0;font-size:0;color:transparent}
+    .project-card__footer .arrow-link .icon{display:none}
+    /* "View Case Study" text hidden; the link stays as the invisible whole-card click area */
+    .project-card__footer{margin:0!important;padding:0!important;border:0!important;height:0;min-height:0}
+    .project-card__footer .arrow-link{font-size:0;line-height:0;padding:0;margin:0;outline:none}
+    .project-card__footer .arrow-link .icon{display:none}
+    .project-card:has(.arrow-link:focus-visible){outline:2px solid var(--color-accent-cobalt);outline-offset:4px}
+    /* Arrow icon after project card titles removed */
+    .project-card__title .icon{display:none}
+    @media (min-width:768px){.work-page .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    /* Quality Intelligence Platform */
+    .qip-info{align-items:center}.qip-info .tag-list{margin-top:14px}
+    .qip-info__text{margin:0;text-align:right;font-size:var(--text-body);line-height:1.6;color:var(--color-text-primary)}
+    @media (max-width:767px){.qip-info__text{text-align:left}}
+    @media (min-width:900px){.cs-metrics--4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+    @media (min-width:768px) and (max-width:899px){.cs-metrics--4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    /* AI Twin case study */
+    .ai-band{background:#14142F;color:#fff;border-radius:0 0 28px 28px;padding:clamp(36px,5vw,56px) 0;margin-block:clamp(40px,5vw,64px) 0}
+    .ai-band__eyebrow{margin:0 0 12px;font-size:.6875rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#C4B5FD}
+    .ai-band__title{margin:0;max-width:22ch;font-size:clamp(1.5rem,3vw,2rem);line-height:1.2;font-weight:500;letter-spacing:-.01em;color:#fff}
+    .ai-steps{list-style:none;margin:clamp(28px,4vw,40px) 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px 16px}
+    .ai-step__num{display:block;font-size:.6875rem;color:rgba(255,255,255,.6);margin-bottom:8px}
+    .ai-step__tile{position:relative;display:grid;place-items:center;height:76px;border-radius:14px;background:radial-gradient(120% 120% at 50% 0%,rgba(124,108,246,.22),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.08);transition:transform var(--motion-standard) var(--motion-ease),background var(--motion-standard) var(--motion-ease)}
+    .ai-step__tile svg{transition:transform var(--motion-standard) var(--motion-ease)}.ai-step:hover .ai-step__tile svg{transform:scale(1.1)}.ai-step:hover .ai-step__tile{transform:translateY(-3px);background:rgba(255,255,255,.1)}
+    .ai-step__label{display:block;margin-top:10px;font-size:.8125rem;line-height:1.4;color:rgba(255,255,255,.88)}
+    @media (min-width:900px){.ai-steps{grid-template-columns:repeat(5,1fr)}.ai-step:not(:last-child) .ai-step__tile::after{content:"";position:absolute;left:100%;top:50%;width:16px;border-top:1px dashed rgba(255,255,255,.25)}}
+    .ai-visual{padding-top:clamp(36px,5vw,56px)}
+    .ai-visual__eyebrow{margin:0 0 10px;font-size:.6875rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--color-accent-cobalt)}
+    .ai-visual__title{margin:0 0 clamp(20px,3vw,28px);max-width:26ch;font-size:clamp(1.5rem,2.8vw,2rem);line-height:1.25;font-weight:600;letter-spacing:-.01em}
+    .ai-row{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin-bottom:16px}
+    @media (max-width:720px){.ai-row{grid-template-columns:1fr}}
+    .ai-card{background:var(--color-surface-subtle);border:1px solid var(--color-pastel-lilac);border-radius:var(--radius-lg);padding:20px;transition:transform var(--motion-standard) var(--motion-ease),box-shadow var(--motion-standard) var(--motion-ease)}
+    .ai-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+    .ai-card__title{margin:0 0 14px;font-size:.875rem;font-weight:600}
+    .ai-swatches{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .ai-swatches li{height:72px;border-radius:8px;transition:transform var(--motion-standard) var(--motion-ease)}
+    .ai-swatches li:hover{transform:scale(1.05)}
+    .ai-type{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap}
+    .ai-type__aa{font-size:2.75rem;line-height:1;font-weight:600}
+    .ai-type__name{font-size:.8125rem;color:var(--color-text-secondary);padding-bottom:6px}
+    .ai-type__weights{display:flex;gap:24px;margin-top:14px;font-size:.8125rem;color:var(--color-text-secondary)}
+    .ai-lang{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px;align-items:center;background:linear-gradient(135deg,var(--color-surface-subtle),var(--color-pastel-lilac))}
+    @media (max-width:720px){.ai-lang{grid-template-columns:1fr}}
+    .ai-lang h3{margin:0 0 10px;font-size:1.25rem;line-height:1.25;font-weight:600}
+    .ai-lang p{margin:0;font-size:.8125rem;line-height:1.6;color:var(--color-text-secondary)}
+    .ai-lang img{width:100%;height:auto;display:block;border-radius:var(--radius-md)}
+
+  </style>
+</head>
+<body>
+
+<!-- Icon sprite: one consistent 24px line family -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3c.6 4.6 3.4 7.4 8 8-4.6.6-7.4 3.4-8 8-.6-4.6-3.4-7.4-8-8 4.6-.6 7.4-3.4 8-8Z"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2.8 20 7v10l-8 4.2L4 17V7l8-4.2Z"/><path d="M4 7l8 4.2L20 7M12 11.2v10"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.8 6.5-5.8s5.9 2.2 6.5 5.8"/><path d="M15 4.7a3.5 3.5 0 0 1 0 6.6M17.6 14.6c2.1.7 3.5 2.6 3.9 5.4"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 6a5 5 0 0 0-3 9c.6.5 1 1.2 1 2h4c0-.8.4-1.5 1-2a5 5 0 0 0-3-9Z"/><path d="M12 1.5V3M4.2 4.2l1.1 1.1M19.8 4.2l-1.1 1.1M1.5 11H3M21 11h1.5"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M10 4c.7 4.7 3.3 7.3 8 8-4.7.7-7.3 3.3-8 8-.7-4.7-3.3-7.3-8-8 4.7-.7 7.3-3.3 8-8Z"/><path d="M19 2v4M17 4h4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-4 3.8-6.5 7.5-6.5s6.7 2.5 7.5 6.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.83-1.75 3.4-1.75 3.64 0 4.24 2.2 4.24 5.07v6.18h-4v-5.48c0-1.31-.03-3-1.83-3-1.83 0-2.12 1.43-2.12 2.9v5.58h-4v-11Z"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ===================== HEADER / NAVIGATION ===================== -->
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="index.html" data-scroll-top aria-label="Tejaswini Puri — home">
+      <span>Tejaswini Puri</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#all-work">Work</a></li>
+      </ul>
+    </nav>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+      <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+      <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile">
+      <ul>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#all-work">Work</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<div id="view-home">
+
+  <!-- ===================== 1. HERO ===================== -->
+  <section class="hero-wrap" id="top" aria-labelledby="hero-title">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero">
+      <div class="hero__content">
+        <p class="eyebrow eyebrow--caps reveal"><svg class="icon" aria-hidden="true"><use href="#i-sparkle"/></svg>UX / Product Designer</p>
+        <h1 class="hero__title reveal" id="hero-title" style="--delay:60ms">
+          <span class="line">Making complexity feel</span>
+          <span class="line"><em class="em-cobalt">simple</em>, through thoughtful design.</span>
+        </h1>
+        <p class="hero__intro reveal" style="--delay:120ms">I’m Tejaswini, a UX/Product Designer who enjoys turning<br> complex problems into clear, intuitive and meaningful digital experiences.</p>
+        <div class="hero__actions reveal" style="--delay:180ms">
+          <a class="btn btn--primary btn--lg" href="#all-work">Explore my work <svg class="icon icon-arrow-ur" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+          <a class="btn btn--secondary btn--lg" href="#about">Get to know me</a>
+        </div>
+      </div>
+
+      <!-- Journal collage: personal photos -->
+      <div class="hero__collage">
+        <figure class="polaroid hp-sunset reveal" style="--delay:100ms">
+          <span class="polaroid__tape" aria-hidden="true"></span>
+          <img src="assets/img/old-digital-camera-screen-showing-a-capt.webp" alt="Old digital camera screen showing a captured photo" width="400" height="320" loading="lazy" decoding="async">
+          <figcaption class="polaroid__caption">Moments clicked</figcaption>
+        </figure>
+        <figure class="polaroid hp-notebook reveal" style="--delay:160ms">
+          <span class="polaroid__tape" aria-hidden="true"></span>
+          <img src="assets/img/misty-green-hill-across-a-calm-lake-fram.webp" alt="Misty green hill across a calm lake, framed by tree leaves" width="400" height="320" loading="lazy" decoding="async">
+          <figcaption class="polaroid__caption">Lake view</figcaption>
+        </figure>
+        <figure class="polaroid hp-vinyl reveal" style="--delay:220ms">
+          <span class="polaroid__tape" aria-hidden="true"></span>
+          <img src="assets/img/cafe-menu-cards-spread-on-a-wooden-table.webp" alt="Cafe menu cards spread on a wooden table, with a Bookbar dessert page on top" width="400" height="320" loading="lazy" decoding="async">
+          <figcaption class="polaroid__caption">Cafe finds</figcaption>
+        </figure>
+        <figure class="polaroid hp-hike reveal" style="--delay:280ms">
+          <span class="polaroid__tape" aria-hidden="true"></span>
+          <img src="assets/img/antaranga-utsav-2026-dance-trophy-with-a.webp" alt="Antaranga Utsav 2026 dance trophy with a certificate of achievement" width="400" height="320" loading="lazy" decoding="async">
+          <figcaption class="polaroid__caption">Awards</figcaption>
+        </figure>
+        <figure class="polaroid hp-coffee reveal" style="--delay:340ms">
+          <span class="polaroid__tape" aria-hidden="true"></span>
+          <img src="assets/img/webinar-slide-on-a-tablet-titled-what-no.webp" alt="Webinar slide on a tablet titled What now? How to stay relevant as a designer" width="400" height="320" loading="lazy" decoding="async">
+          <figcaption class="polaroid__caption">Workshops</figcaption>
+        </figure>
+
+        <!-- Decorative doodles (hidden from assistive tech) -->
+        <svg class="doodle d-plane" viewBox="0 0 200 110" aria-hidden="true" focusable="false">
+          <path class="dash" d="M6 104C22 76 52 60 86 64c26 3 34-22 18-30-14-7-28 8-16 22 14 15 44 10 70-16"/>
+          <path d="M160 40 197 6l-14 42-13-12-10 4Z"/><path d="M170 36 197 6"/>
+        </svg>
+        <svg class="doodle d-spark1" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg>
+        <svg class="doodle d-spark2" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg>
+        <svg class="doodle d-burstL" viewBox="0 0 34 28" aria-hidden="true"><path d="M4 18l9 3M8 6l9 9M22 2l2 11"/></svg>
+        <svg class="doodle d-burstT" viewBox="0 0 30 32" aria-hidden="true"><path d="M4 14l12 6M10 3l8 12M24 2l-1 13"/></svg>
+        <svg class="doodle d-burstR" viewBox="0 0 40 26" aria-hidden="true"><path d="M4 22l3-12M14 23l9-18M26 24l10-8"/></svg>
+        <svg class="doodle d-hearts" viewBox="0 0 42 36" aria-hidden="true">
+          <path d="M8 13C3 10 2 4 6 3c2.5-.6 3.6 1.4 4 3 1-1.6 3-3 5-1.6 3 2.2 0 7-7 8.6Z"/>
+          <path d="M28 33c-7-3-10-10-5-12.5 3-1.4 5 .8 6 2.6 1.4-1.8 4-3 6.4-1.2 3.6 3 .4 9-7.4 11.1Z"/>
+        </svg>
+        <svg class="doodle d-arc" viewBox="0 0 200 135" aria-hidden="true">
+          <path class="dash" d="M118 8c40 2 66 28 74 74M190 92l-4 22"/>
+          <path class="dash" d="M28 92c-4 14-8 26-14 38"/>
+          <path d="M70 102c-4-2-5-6-3-8 1.6-1.4 3.4-.4 4 .8.8-1.2 2.6-2 4-.8 2 2-.4 6-5 8Z"/>
+          <path d="M166 104l8 10 10 4"/><path d="M160 112l14 8M172 98l6 12"/>
+        </svg>
+        <svg class="doodle d-burstR2" viewBox="0 0 34 30" aria-hidden="true"><path d="M4 4l8 10M16 2l2 12M28 8l-8 8"/></svg>
+        <svg class="doodle d-cup" viewBox="0 0 72 62" aria-hidden="true">
+          <path class="dash" d="M30 22c4-10 14-16 40-20"/>
+          <path d="M8 36h28v8c0 7-6 12-14 12S8 51 8 44v-8Z"/><path d="M36 39h3a4 4 0 0 1 0 8h-3.5"/><path d="M4 58h36"/>
+          <path d="M16 30c-2-3 2-4 0-8M24 30c-2-3 2-4 0-8"/>
+        </svg>
+        <svg class="doodle d-spark3" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg>
+        <svg class="doodle d-leaf" viewBox="0 0 44 56" aria-hidden="true">
+          <path d="M6 54C14 40 24 24 38 4"/><path d="M38 4c-12 2-18 10-16 22 10-2 16-10 16-22Z"/>
+          <path d="M18 34c-10-2-14-10-12-18 8 2 12 8 12 18Z"/><path d="M14 44c8-4 16-4 22 0-6 5-14 5-22 0Z"/>
+        </svg>
+        <svg class="doodle d-music" viewBox="0 0 100 58" aria-hidden="true">
+          <path d="M8 18l-4-6M14 13l-1-7M20 14l3-6"/>
+          <path d="M14 44v-8a17 17 0 0 1 34 0v8"/><rect x="10" y="38" width="9" height="16" rx="4"/><rect x="43" y="38" width="9" height="16" rx="4"/>
+          <path d="M70 34V10l18-5v22"/><circle cx="66" cy="35" r="4"/><circle cx="84" cy="28" r="4"/><path d="M70 16l18-5"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 2. SELECTED WORK ===================== -->
+  <section class="section work" id="work" aria-labelledby="work-title">
+    <div class="container">
+      <p class="eyebrow reveal"><svg class="icon" aria-hidden="true"><use href="#i-cube"/></svg>Selected Work</p>
+      <div class="section-head section-head--work reveal">
+        <h2 class="t-h2 section-head__title" id="work-title">Some problems I’ve <em class="em-cobalt">enjoyed</em> solving.</h2>
+        <div class="section-head__action"><a class="arrow-link" href="#all-work">View all work</a></div>
+      </div>
+
+      <span class="anchor-stub" id="project-risk" aria-hidden="true"></span><span class="anchor-stub" id="project-self-healing" aria-hidden="true"></span>
+      <ul class="project-grid">
+        <li class="project-card project-card--lime reveal" id="project-spatialair">
+          <div class="project-card__media"><img src="assets/spatialair/card.svg" alt="SpatialAir Spaces view on a laptop: isometric floor plan with glowing sensor points" width="640" height="400" loading="lazy"></div>
+          <div class="project-card__body">
+            <h3 class="project-card__title"><span>SpatialAir Intelligence <span class="nowrap">Platform</span></span></h3>
+            <p class="project-card__desc">Transforming indoor air monitoring into a visual, data-driven control experience.</p>
+            <ul class="tag-list" aria-label="Tags"><li class="tag tag--lavender">UX/UI</li><li class="tag tag--lavender">Web Application</li><li class="tag tag--lavender">Spatial Platform</li></ul>
+            <div class="project-card__footer"><a class="arrow-link" href="#spatialair-intelligence-platform">View Case Study<span class="visually-hidden">: SpatialAir Intelligence Platform</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a></div>
+          </div>
+        </li>
+        <li class="project-card project-card--mint reveal" style="--delay:80ms" id="project-driver-led">
+          <div class="project-card__media"><img src="assets/img/driver-app-your-jobs-screen-with-starter.svg" alt="Driver app Your Jobs screen with Starter, Hanger and Flyer jobs and a green Pick-up Materials button" width="640" height="400" loading="lazy"></div>
+          <div class="project-card__body">
+            <h3 class="project-card__title"><span>Driver-Led <span class="nowrap">Logistics</span></span></h3>
+            <p class="project-card__desc">A driver-focused app redesign that reduces delays and simplifies job execution.</p>
+            <ul class="tag-list" aria-label="Tags"><li class="tag tag--lavender">UX/UI</li><li class="tag tag--lavender">App Modernization</li><li class="tag tag--lavender">Logistics</li></ul>
+            <div class="project-card__footer"><a class="arrow-link" href="#driver-led-logistics">View Case Study<span class="visually-hidden">: Driver-Led Logistics</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a></div>
+          </div>
+        </li>
+        <li class="project-card project-card--cobalt reveal" style="--delay:160ms" id="project-ai-twin">
+          <div class="project-card__media"><img src="assets/img/chat-with-alex-ai-twin-on-a-phone-with-f.svg" alt="Chat with Alex AI Twin on a phone, with floating heart and voice cards" width="640" height="400" loading="lazy"></div>
+          <div class="project-card__body">
+            <h3 class="project-card__title"><span>AI Twin <span class="nowrap">Social Platform</span></span></h3>
+            <p class="project-card__desc">A social platform where fans interact with AI digital twins of their favorite creators.</p>
+            <ul class="tag-list" aria-label="Tags"><li class="tag tag--lavender">UX/UI</li><li class="tag tag--lavender">AI Product</li><li class="tag tag--lavender">Social Platform</li></ul>
+            <div class="project-card__footer"><a class="arrow-link" href="#ai-twin-social-platform">View Case Study<span class="visually-hidden">: AI Twin Social Platform</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a></div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== 3. DESIGN FOUNDATION ===================== -->
+  <section class="section foundation" id="foundation" aria-labelledby="foundation-title">
+    <div class="container">
+      <p class="eyebrow reveal"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>My Design Process</p>
+      <div class="section-head reveal">
+        <h2 class="t-h2 section-head__title" id="foundation-title">My Design <em class="em-cobalt">Foundation</em></h2>
+      </div>
+
+      <ul class="foundation-grid">
+        <li class="foundation-card foundation-card--blush reveal">
+          <span class="foundation-card__tape" aria-hidden="true"></span>
+          <svg class="icon icon--lg foundation-card__icon" aria-hidden="true"><use href="#i-users"/></svg>
+          <h3 class="foundation-card__title">User-Centered Design</h3>
+          <p class="foundation-card__desc">Designing around real user needs, behaviours and goals.</p>
+        </li>
+        <li class="foundation-card foundation-card--blue reveal" style="--delay:80ms">
+          <span class="foundation-card__tape" aria-hidden="true"></span>
+          <svg class="icon icon--lg foundation-card__icon" aria-hidden="true"><use href="#i-bulb"/></svg>
+          <h3 class="foundation-card__title">Problem Solving</h3>
+          <p class="foundation-card__desc">Turning complex challenges into clear, intuitive solutions.</p>
+        </li>
+        <li class="foundation-card foundation-card--mint reveal" style="--delay:160ms">
+          <span class="foundation-card__tape" aria-hidden="true"></span>
+          <svg class="icon icon--lg foundation-card__icon" aria-hidden="true"><use href="#i-layers"/></svg>
+          <h3 class="foundation-card__title">Design Systems</h3>
+          <p class="foundation-card__desc">Building consistent, scalable and accessible experiences.</p>
+        </li>
+        <li class="foundation-card foundation-card--lilac reveal" style="--delay:240ms">
+          <span class="foundation-card__tape" aria-hidden="true"></span>
+          <svg class="icon icon--lg foundation-card__icon" aria-hidden="true"><use href="#i-sparkles"/></svg>
+          <h3 class="foundation-card__title">Continuous Learning</h3>
+          <p class="foundation-card__desc">Exploring new tools, AI and design practices to stay evolving.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</div>
+
+<div id="view-case" hidden>
+<!-- ===================== 1. PROJECT INTRODUCTION ===================== -->
+  <section class="cs-intro" aria-labelledby="cs-title">
+    <div class="container">
+      <h1 class="cs-title reveal" id="cs-title" style="--delay:60ms"><span class="cs-title__line">Driver-Led</span> <span class="cs-title__line">Logistics</span></h1>
+      <p class="cs-lede reveal" style="--delay:120ms">A driver-first app that makes job planning and execution faster and clearer.</p>
+      <figure class="cs-frame cs-hero--wide reveal" style="--delay:180ms">
+        <img loading="lazy" src="assets/img/redi-driver-app-system-check-screen-on-a.webp" width="1600" height="800" decoding="async"
+             alt="Redi driver app System Check screen on a tablet, flanked by two delivery trucks, with floating cards for route, Today’s Jobs, analytics and System Ready">
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="cs-pair qip-info reveal">
+      <section class="cs-block" aria-labelledby="dl-info-title"><h2 class="cs-h2" id="dl-info-title">Project Info</h2><ul class="tag-list" aria-label="Tags"><li class="tag tag--lavender">UX/UI</li><li class="tag tag--lavender">App Modernization</li><li class="tag tag--lavender">Logistics</li></ul></section>
+      <span class="cs-pair__rule" aria-hidden="true"></span>
+      <p class="qip-info__text">A driver-first logistics app that streamlines pre-job checks, job planning and paperwork so crews can start moves faster and with more confidence.</p>
+    </div>
+    <!-- ===================== 2. PROBLEM / APPROACH ===================== -->
+    <div class="cs-pair reveal">
+      <section class="cs-block" aria-labelledby="problem-title">
+        <h2 class="cs-h2" id="problem-title">Problem</h2>
+        <p>The absence of a clear, reliable, and unified driver experience limited drivers’ ability to plan effectively, execute jobs smoothly, and complete moves confidently.</p>
+        <ul class="cs-list">
+          <li><strong>Delays, interruptions,</strong> and increased dependency on office support.</li>
+        </ul>
+      </section>
+      <span class="cs-pair__rule" aria-hidden="true"></span>
+      <section class="cs-block" aria-labelledby="approach-title">
+        <h2 class="cs-h2" id="approach-title">Our Approach</h2>
+        <ul class="cs-list">
+          <li>Mapped the driver workflow to identify <strong>key customer touch points.</strong></li>
+          <li>Analyzed operations data to uncover <strong>recurring friction and failures</strong> impacting business processes.</li>
+          <li>Audited screens for <strong>cognitive load, unclear actions, and redundancy.</strong></li>
+          <li>Used <strong>AI to validate insights</strong> and strengthen UX alignment.</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- ===================== 3. CHALLENGES / SOLUTIONS ===================== -->
+    <div class="cs-pair reveal">
+      <section class="cs-block" aria-labelledby="challenges-title">
+        <h2 class="cs-h2 cs-h2--accent" id="challenges-title">Challenges</h2>
+        <ul class="cs-list">
+          <li>Insights were derived from <strong>persona-based</strong> behavioral analysis based on secondary research.</li>
+          <li>Streamline the process while ensuring all <strong>legally mandated steps</strong> are maintained for regulatory and compliance purposes.</li>
+          <li>Real-World Usage Conditions, drivers use the app: <strong>Outdoors, With gloves, Under time pressure, In front of customers.</strong></li>
+          <li>Work within the <strong>existing color palette and brand guidelines</strong>, improving usability and clarity without altering the core visual identity.</li>
+        </ul>
+      </section>
+      <span class="cs-pair__rule" aria-hidden="true"></span>
+      <section class="cs-block" aria-labelledby="solutions-title">
+        <h2 class="cs-h2 cs-h2--accent" id="solutions-title">Solutions</h2>
+        <ul class="cs-list">
+          <li>Improved a <strong>pre-job readiness layer</strong> to validate system configuration before work begins, preventing mid-job delays and payment failures.</li>
+          <li>Enabled better planning by <strong>surfacing key job information</strong> upfront.</li>
+          <li>Simplified navigation using a clear information architecture, with <strong>prioritized actions</strong> and consistent <strong>primary CTA placement.</strong></li>
+          <li>Increased <strong>tap target sizes</strong> for tablet and glove friendly use.</li>
+          <li>Organized paperwork so drivers can <strong>quickly access required documents.</strong></li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- ===================== 4. DESIGNED SCREENS ===================== -->
+    <section class="cs-section cs-section--ruled reveal" aria-labelledby="screens-title">
+      <div class="cs-gallery__head"><h2 class="cs-h2" id="screens-title">Designed Screens</h2></div>
+      <figure class="cs-frame cs-gallery__main">
+        <img src="assets/img/old-screens-beside-the-redesigned-redi-s.webp" width="1173" height="1341" loading="lazy" decoding="async" alt="Old screens beside the redesigned Redi screens: System Check, job detail with pickup and delivery steps, Your Jobs list with a green Initiate Starter button, crew list, and a list of items that can’t be transported">
+      </figure>
+    </section>
+
+    <!-- ===================== 5. RESULTS & IMPACT ===================== -->
+    <section class="cs-section reveal" aria-labelledby="results-title">
+      <h2 class="cs-h2" id="results-title">Results &amp; Impact</h2>
+      <ul class="cs-metrics">
+        <li class="cs-metric"><span class="cs-metric__value">30%</span><span class="cs-metric__label">Faster job initiation</span></li>
+        <li class="cs-metric"><span class="cs-metric__value">40%</span><span class="cs-metric__label">Decrease in driver-to-office support calls</span></li>
+        <li class="cs-metric"><span class="cs-metric__value">50%</span><span class="cs-metric__label">Reduction in frontend effort</span></li>
+      </ul>
+    </section>
+
+    <!-- ===================== 6. PROJECT NAVIGATION ===================== -->
+    <nav class="cs-pager reveal" aria-label="More projects">
+      <a class="cs-pager__link cs-pager__link--prev" href="#spatialair-intelligence-platform">
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-l"/></svg>
+        <span class="cs-pager__title">Previous Project</span>
+        <span class="cs-pager__sub">SpatialAir Intelligence Platform</span>
+      </a>
+      <span class="cs-pager__rule" aria-hidden="true"></span>
+      <a class="cs-pager__link cs-pager__link--next" href="#ai-twin-social-platform">
+        <span class="cs-pager__title">Next Project</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg>
+        <span class="cs-pager__sub">AI Twin Social Platform</span>
+      </a>
+    </nav>
+
+  </div>
+
+  
+</div>
+
+<div id="view-case-ai" hidden>
+  <section class="cs-intro" aria-labelledby="ai-title">
+    <div class="container">
+      <h1 class="cs-title reveal" id="ai-title" style="--delay:60ms"><span class="cs-title__line">AI Twin</span> <span class="cs-title__line">Social Platform</span></h1>
+      <p class="cs-lede reveal" style="--delay:120ms">A social platform where fans chat with AI twins of their favorite creators, anytime.</p>
+      <figure class="cs-frame cs-hero--wide reveal" style="--delay:180ms">
+        <img loading="lazy" src="assets/img/a-fan-smiling-at-her-phone-beside-a-larg.webp" width="1671" height="941" decoding="async" alt="A fan smiling at her phone beside a large phone showing a chat with Alex AI Twin, with floating heart, voice and video cards">
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="cs-pair qip-info reveal">
+      <section class="cs-block" aria-labelledby="ai-info-title"><h2 class="cs-h2" id="ai-info-title">Project Info</h2><ul class="tag-list" aria-label="Tags"><li class="tag tag--lavender">UX/UI</li><li class="tag tag--lavender">AI Product</li><li class="tag tag--lavender">Social Platform</li></ul></section>
+      <span class="cs-pair__rule" aria-hidden="true"></span>
+      <p class="qip-info__text">A social platform that lets fans interact with AI digital twins of their favorite creators through personalized, always-available conversations.</p>
+    </div>
+    <div class="cs-pair reveal">
+      <section class="cs-block" aria-labelledby="ai-problem-title">
+        <h2 class="cs-h2" id="ai-problem-title">Problem</h2>
+        <p>Fans often have limited, one-way interactions with creators, making it hard to feel a true connection beyond occasional posts.</p>
+        <ul class="cs-list"><li><strong>Limited and inconsistent engagement</strong> with creators.</li><li>No <strong>personalized, always-available</strong> interaction experience.</li></ul>
+      </section>
+      <span class="cs-pair__rule" aria-hidden="true"></span>
+      <section class="cs-block" aria-labelledby="ai-approach-title">
+        <h2 class="cs-h2" id="ai-approach-title">Our Approach</h2>
+        <ul class="cs-list"><li>Mapped the fan and creator journeys to identify <strong>key moments for meaningful interaction.</strong></li><li>Defined features for <strong>personalized, real-time conversations</strong> with AI twins.</li><li>Designed an <strong>engaging, safe, and scalable</strong> social experience.</li><li>Validated the concept through <strong>user feedback and iterative prototyping.</strong></li></ul>
+      </section>
+    </div>
+
+    <div class="cs-pair reveal">
+      <section class="cs-block" aria-labelledby="ai-challenges-title">
+        <h2 class="cs-h2 cs-h2--accent" id="ai-challenges-title">Challenges</h2>
+        <ul class="cs-list"><li>Balancing <strong>authenticity and personalization</strong> in AI twin conversations.</li><li>Designing for <strong>trust, safety, and content moderation</strong> at scale.</li><li>Creating a <strong>cohesive experience</strong> for both fans and creators.</li><li>Organizing <strong>diverse interaction types</strong> (chat, voice, media, community) without overwhelming users.</li></ul>
+      </section>
+      <span class="cs-pair__rule" aria-hidden="true"></span>
+      <section class="cs-block" aria-labelledby="ai-solutions-title">
+        <h2 class="cs-h2 cs-h2--accent" id="ai-solutions-title">Solutions</h2>
+        <ul class="cs-list"><li>Designed a <strong>Twin Hub</strong> for seamless discovery and interaction with AI twins.</li><li>Personalized experiences with <strong>context-aware conversations,</strong> recommendations, and progress.</li><li>Built <strong>creator tools</strong> to customize their AI twin’s persona, tone, and interaction goals.</li><li>Integrated <strong>community features</strong> to enable fan-to-fan engagement around the creator.</li></ul>
+      </section>
+    </div>
+  </div>
+
+  <section class="ai-band reveal" aria-labelledby="ai-band-title">
+    <div class="container">
+      <p class="ai-band__eyebrow">Our Approach</p>
+      <h2 class="ai-band__title" id="ai-band-title">From understanding the experience to bringing it to life</h2>
+      <ol class="ai-steps"><li class="ai-step reveal" style="--delay:60ms"><span class="ai-step__num">01</span><span class="ai-step__tile" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="17" r="10" fill="#7C6CF6" fill-opacity=".22" stroke="#C4B5FD" stroke-width="1.8"/><path d="M24.5 24.5 33 33" stroke="#C4B5FD" stroke-width="2.6"/><path d="M14.2 14.4a3 3 0 1 1 4.2 2.7c-1 .5-1.4 1-1.4 2" stroke="#fff" stroke-width="1.8"/><circle cx="17" cy="22" r="1.1" fill="#fff"/></svg></span><span class="ai-step__label">Understand the problem</span></li><li class="ai-step reveal" style="--delay:120ms"><span class="ai-step__num">02</span><span class="ai-step__tile" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M6 29C12 29 12 12 20 12s8 17 14 17" stroke="#A78BFA" stroke-width="1.8" stroke-dasharray="2 3.5"/><circle cx="6" cy="29" r="3.2" fill="#5B8DEF"/><circle cx="20" cy="12" r="3.2" fill="#A78BFA"/><circle cx="34" cy="29" r="3.2" fill="#F472B6"/></svg></span><span class="ai-step__label">Structure the journey</span></li><li class="ai-step reveal" style="--delay:180ms"><span class="ai-step__num">03</span><span class="ai-step__tile" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="16" r="9" fill="#5B8DEF" fill-opacity=".75"/><circle cx="25" cy="16" r="9" fill="#F472B6" fill-opacity=".75"/><circle cx="20" cy="25" r="9" fill="#A78BFA" fill-opacity=".75"/></svg></span><span class="ai-step__label">Explore the visual direction</span></li><li class="ai-step reveal" style="--delay:240ms"><span class="ai-step__num">04</span><span class="ai-step__tile" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="13" height="13" rx="3.5" fill="#7C6CF6" fill-opacity=".28" stroke="#C4B5FD" stroke-width="1.8"/><circle cx="29" cy="11.5" r="6.5" stroke="#C4B5FD" stroke-width="1.8"/><rect x="5" y="22" width="13" height="13" rx="3.5" stroke="#C4B5FD" stroke-width="1.8"/><path d="m24 22 11 4.6-4.9 1.8-1.8 4.9z" fill="#fff" stroke="#14142F" stroke-width="1.2"/></svg></span><span class="ai-step__label">Design the system and interactions</span></li><li class="ai-step reveal" style="--delay:300ms"><span class="ai-step__num">05</span><span class="ai-step__tile" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="19" cy="21" r="13" fill="#7C6CF6" fill-opacity=".25" stroke="#C4B5FD" stroke-width="1.8"/><path d="m12.5 21.5 4.8 4.8 9.2-10" stroke="#fff" stroke-width="2.6"/><path d="M33 4v7M29.5 7.5h7" stroke="#F472B6" stroke-width="1.8"/></svg></span><span class="ai-step__label">Refine the complete experience</span></li></ol>
+    </div>
+  </section>
+
+  <div class="container">
+    <section class="ai-visual reveal" aria-labelledby="ai-visual-title">
+      <p class="ai-visual__eyebrow">Visual Exploration &amp; Design System</p>
+      <h2 class="ai-visual__title" id="ai-visual-title">Creating a visual language that supports the experience</h2>
+      <div class="ai-row">
+        <div class="ai-card">
+          <h3 class="ai-card__title">Color Palette</h3>
+          <ul class="ai-swatches">
+            <li style="background:#5B3DF5" title="Indigo #5B3DF5"><span class="visually-hidden">Indigo</span></li>
+            <li style="background:#9A12F0" title="Violet #9A12F0"><span class="visually-hidden">Violet</span></li>
+            <li style="background:#DDF6F8" title="Ice #DDF6F8"><span class="visually-hidden">Ice</span></li>
+            <li style="background:#1D2235" title="Midnight #1D2235"><span class="visually-hidden">Midnight</span></li>
+          </ul>
+        </div>
+        <div class="ai-card">
+          <h3 class="ai-card__title">Typography</h3>
+          <div class="ai-type"><span class="ai-type__aa" aria-hidden="true">Aa</span><span class="ai-type__name">Inter</span></div>
+          <div class="ai-type__weights"><span style="font-weight:400">Regular</span><span style="font-weight:500">Medium</span><span style="font-weight:700;color:var(--color-text-primary)">Semibold</span></div>
+        </div>
+      </div>
+      <div class="ai-card ai-lang">
+        <div>
+          <h3>Creating a consistent design language</h3>
+          <p>A reusable set of UI components was developed to maintain consistency across the product. Standardized styles, layouts, and interaction patterns help create a cohesive user experience while making the interface usable at scale.</p>
+        </div>
+        <img src="assets/img/sample-components-a-step-by-step-account.webp" width="1704" height="802" loading="lazy" decoding="async" alt="Sample components: a step-by-step account creation card, a post card with likes and a Share action, and a Create your account call-to-action">
+      </div>
+    </section>
+
+    <section class="cs-section cs-section--ruled reveal" aria-labelledby="ai-screens-title">
+      <div class="cs-gallery__head"><h2 class="cs-h2" id="ai-screens-title">Designed Screens</h2></div>
+      <figure class="cs-frame cs-gallery__main">
+        <img src="assets/img/three-phone-screens-with-captions-profil.webp" width="2000" height="2009" loading="lazy" decoding="async" alt="Three phone screens with captions: Profile Verification with account setup steps, Chat Experience with a conversation and keyboard, and AI Personality Profile with stats and conversations">
+      </figure>
+    </section>
+
+    <section class="cs-section reveal" aria-labelledby="ai-results-title">
+      <h2 class="cs-h2" id="ai-results-title">Results &amp; Impact</h2>
+      <ul class="cs-metrics">
+        <li class="cs-metric"><span class="cs-metric__value">3x</span><span class="cs-metric__label">Higher engagement vs. traditional content</span></li>
+        <li class="cs-metric"><span class="cs-metric__value">60%</span><span class="cs-metric__label">Users felt a stronger connection with the creator</span></li>
+        <li class="cs-metric"><span class="cs-metric__value">85%</span><span class="cs-metric__label">Found the experience personalized and valuable</span></li>
+      </ul>
+    </section>
+
+    <nav class="cs-pager reveal" aria-label="More projects">
+      <a class="cs-pager__link cs-pager__link--prev" href="#driver-led-logistics">
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-l"/></svg>
+        <span class="cs-pager__title">Previous Project</span>
+        <span class="cs-pager__sub">Driver-Led Logistics</span>
+      </a>
+      <span class="cs-pager__rule" aria-hidden="true"></span>
+      <a class="cs-pager__link cs-pager__link--next" href="#quality-intelligence-platform">
+        <span class="cs-pager__title">Next Project</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg>
+        <span class="cs-pager__sub">Quality Intelligence Platform</span>
+      </a>
+    </nav>
+  </div>
+</div>
+
+<div id="view-case-qip" hidden>
+  <section class="cs-intro" aria-labelledby="qip-title">
+    <div class="container">
+      <h1 class="cs-title reveal" id="qip-title" style="--delay:60ms"><span class="cs-title__line">Quality</span> <span class="cs-title__line">Intelligence Platform</span></h1>
+      <p class="cs-lede reveal" style="--delay:120ms">Transforming QA preparation with AI-powered quality intelligence.</p>
+      <figure class="cs-frame cs-hero--wide reveal" style="--delay:180ms"><img loading="lazy" src="assets/img/quality-intelligence-platform-dashboard.webp" width="1672" height="941" decoding="async" alt="Quality Intelligence Platform dashboard showing all projects with test counts and progress, surrounded by floating cards for Requirement Completeness 87%, AI Test Generation, Risk Prioritization and Test Traceability 100%"></figure>
+    </div>
+  </section>
+  <div class="container">
+    <div class="cs-pair qip-info reveal">
+      <section class="cs-block" aria-labelledby="qip-info-title"><h2 class="cs-h2" id="qip-info-title">Project Info</h2><ul class="tag-list" aria-label="Tags"><li class="tag tag--lavender">UX/UI</li><li class="tag tag--lavender">Enterprise SaaS</li><li class="tag tag--lavender">AI-powered QA</li></ul></section>
+      <span class="cs-pair__rule" aria-hidden="true"></span>
+      <p class="qip-info__text">An AI-powered QA platform that simplifies requirement validation, risk prioritization, and intelligent test generation through a connected workflow.</p>
+    </div>
+    <div class="cs-pair reveal">
+      <section class="cs-block" aria-labelledby="qip-problem-title"><h2 class="cs-h2" id="qip-problem-title">Problem</h2><p>QA teams lose time to scattered information and incomplete requirements, which slows testing and risks missed scenarios.</p><ul class="cs-list"><li>Requirements often lack <strong>essential details and clear acceptance criteria.</strong></li><li>Engineering information is <strong>scattered across multiple tools</strong> and documents.</li><li><strong>Risk analysis</strong> relies heavily on manual effort and individual expertise.</li><li>Creating and preparing test cases is <strong>time-consuming.</strong></li><li>Maintaining <strong>traceability</strong> between requirements and test cases is challenging.</li><li>Gaps in requirements can lead to <strong>missed scenarios and incomplete test coverage.</strong></li></ul></section>
+      <span class="cs-pair__rule" aria-hidden="true"></span>
+      <section class="cs-block" aria-labelledby="qip-approach-title"><h2 class="cs-h2" id="qip-approach-title">Our Approach</h2><ul class="cs-list"><li>Reviewed existing <strong>QA workflows</strong> to identify gaps in requirement analysis, test preparation and risk assessment.</li><li>Connected engineering sources into a <strong>unified knowledge base</strong> for better product understanding.</li><li>Designed <strong>structured workflows</strong> to validate requirements, identify gaps and improve completeness using AI.</li><li>Introduced <strong>risk-based prioritization</strong> to help teams focus on critical test scenarios.</li><li>Designed an <strong>end-to-end test strategy experience</strong> covering test generation, coverage analysis and seamless export.</li></ul></section>
+    </div>
+    <div class="cs-pair reveal">
+      <section class="cs-block" aria-labelledby="qip-challenges-title"><h2 class="cs-h2 cs-h2--accent" id="qip-challenges-title">Challenges</h2><ul class="cs-list"><li>Integrating <strong>fragmented engineering data</strong> from multiple sources into one unified view.</li><li>Identifying <strong>missing information, acceptance criteria and dependencies</strong> across requirements.</li><li>Simplifying <strong>complex product relationships</strong> and technical information for better understanding.</li><li>Building <strong>user trust in AI-generated recommendations</strong> through transparency and clear feedback.</li><li>Translating complex business and technical risks into <strong>actionable testing priorities.</strong></li></ul></section>
+      <span class="cs-pair__rule" aria-hidden="true"></span>
+      <section class="cs-block" aria-labelledby="qip-solutions-title"><h2 class="cs-h2 cs-h2--accent" id="qip-solutions-title">Solutions</h2><ul class="cs-list"><li><strong>Centralized Knowledge Hub:</strong> Unified engineering data from Jira, Azure DevOps, PRDs and existing test cases into a single source of truth.</li><li><strong>Connected Knowledge Graph:</strong> Mapped relationships and dependencies between user stories, features, components and test cases for better visibility and traceability.</li><li><strong>Product Matrix:</strong> Created a structured product view to identify missing features, requirement gaps and their supporting source references.</li><li><strong>Intelligent Test Strategy:</strong> Enabled risk-based prioritization and AI test generation to create structured test cases with improved coverage and traceability.</li></ul></section>
+    </div>
+    <section class="cs-section cs-section--ruled reveal" aria-labelledby="qip-screens-heading">
+      <div class="cs-gallery__head"><h2 class="cs-h2" id="qip-screens-heading">Designed Screens</h2></div>
+      <figure class="cs-frame cs-gallery__main"><img src="assets/img/quality-intelligence-platform-designed-s.webp" width="2000" height="2090" loading="lazy" decoding="async" alt="Quality Intelligence Platform designed screens: the Projects dashboard with project cards and progress, the user story Risk Distribution view with pie and bar charts, and the Test Suite Evaluation screen with quality score and AI improvement suggestions"></figure>
+    </section>
+    <section class="cs-section reveal" aria-labelledby="qip-results-title"><h2 class="cs-h2" id="qip-results-title">Results &amp; Impact</h2>
+      <ul class="cs-metrics cs-metrics--4">
+        <li class="cs-metric"><span class="cs-metric__value">3x</span><span class="cs-metric__label">Faster test preparation</span></li>
+        <li class="cs-metric"><span class="cs-metric__value">60%</span><span class="cs-metric__label">Reduction in manual effort</span></li>
+        <li class="cs-metric"><span class="cs-metric__value">87%</span><span class="cs-metric__label">Requirement completeness</span></li>
+        <li class="cs-metric"><span class="cs-metric__value">100%</span><span class="cs-metric__label">Test traceability across projects</span></li>
+      </ul></section>
+    <nav class="cs-pager reveal" aria-label="More projects">
+      <a class="cs-pager__link cs-pager__link--prev" href="#ai-twin-social-platform"><svg class="icon" aria-hidden="true"><use href="#i-arrow-l"/></svg><span class="cs-pager__title">Previous Project</span><span class="cs-pager__sub">AI Twin Social Platform</span></a>
+      <span class="cs-pager__rule" aria-hidden="true"></span>
+      <a class="cs-pager__link cs-pager__link--next" href="#spatialair-intelligence-platform"><span class="cs-pager__title">Next Project</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg><span class="cs-pager__sub">SpatialAir Intelligence Platform</span></a>
+    </nav>
+  </div>
+</div>
+
+<div id="view-work" hidden>
+  <section class="section work-page" aria-labelledby="work-page-title">
+    <div class="container">
+      <p class="eyebrow reveal"><svg class="icon" aria-hidden="true"><use href="#i-cube"/></svg>Selected Work</p>
+      <div class="section-head section-head--work reveal">
+        <h1 class="t-h2 section-head__title" id="work-page-title">Some problems I’ve <em class="em-cobalt">enjoyed</em> solving.</h1>
+        <span class="section-head__divider" aria-hidden="true"></span>
+        <p class="section-head__text">A few projects where I turned complex challenges into simple, usable and meaningful experiences.</p>
+      </div>
+      <ul class="project-grid">
+        <li class="project-card project-card--lime reveal">
+          <div class="project-card__media"><img src="assets/spatialair/card.svg" alt="SpatialAir Spaces view on a laptop: isometric floor plan with glowing sensor points" width="640" height="400" loading="lazy"></div>
+          <div class="project-card__body">
+            <h3 class="project-card__title"><span>SpatialAir Intelligence <span class="nowrap">Platform</span></span></h3>
+            <p class="project-card__desc">Transforming indoor air monitoring into a visual, data-driven control experience.</p>
+            <ul class="tag-list" aria-label="Tags"><li class="tag tag--lavender">UX/UI</li><li class="tag tag--lavender">Web Application</li><li class="tag tag--lavender">Spatial Platform</li></ul>
+            <div class="project-card__footer"><a class="arrow-link" href="#spatialair-intelligence-platform">View Case Study<span class="visually-hidden">: SpatialAir Intelligence Platform</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a></div>
+          </div>
+        </li>
+        <li class="project-card project-card--mint reveal" style="--delay:80ms">
+          <div class="project-card__media"><img src="assets/img/driver-app-your-jobs-screen-with-starter.svg" alt="Driver app Your Jobs screen with Starter, Hanger and Flyer jobs and a green Pick-up Materials button" width="640" height="400" loading="lazy"></div>
+          <div class="project-card__body">
+            <h3 class="project-card__title"><span>Driver-Led <span class="nowrap">Logistics</span></span></h3>
+            <p class="project-card__desc">A driver-focused app redesign that reduces delays and simplifies job execution.</p>
+            <ul class="tag-list" aria-label="Tags"><li class="tag tag--lavender">UX/UI</li><li class="tag tag--lavender">App Modernization</li><li class="tag tag--lavender">Logistics</li></ul>
+            <div class="project-card__footer"><a class="arrow-link" href="#driver-led-logistics">View Case Study<span class="visually-hidden">: Driver-Led Logistics</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a></div>
+          </div>
+        </li>
+        <li class="project-card project-card--cobalt reveal" style="--delay:160ms">
+          <div class="project-card__media"><img src="assets/img/chat-with-alex-ai-twin-on-a-phone-with-f.svg" alt="Chat with Alex AI Twin on a phone, with floating heart and voice cards" width="640" height="400" loading="lazy"></div>
+          <div class="project-card__body">
+            <h3 class="project-card__title"><span>AI Twin <span class="nowrap">Social Platform</span></span></h3>
+            <p class="project-card__desc">A social platform where fans interact with AI digital twins of their favorite creators.</p>
+            <ul class="tag-list" aria-label="Tags"><li class="tag tag--lavender">UX/UI</li><li class="tag tag--lavender">AI Product</li><li class="tag tag--lavender">Social Platform</li></ul>
+            <div class="project-card__footer"><a class="arrow-link" href="#ai-twin-social-platform">View Case Study<span class="visually-hidden">: AI Twin Social Platform</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a></div>
+          </div>
+        </li>
+        <li class="project-card project-card--rose reveal" style="--delay:240ms">
+          <div class="project-card__media"><img src="assets/img/quality-dashboard-with-project-cards-sum.svg" alt="Quality dashboard with project cards, summary stats and completeness bars" width="640" height="400" loading="lazy"></div>
+          <div class="project-card__body">
+            <h3 class="project-card__title"><span>Quality <span class="nowrap">Intelligence Platform</span></span></h3>
+            <p class="project-card__desc">Transforming QA preparation with AI-powered quality intelligence.</p>
+            <ul class="tag-list" aria-label="Tags"><li class="tag tag--lavender">UX/UI</li><li class="tag tag--lavender">Enterprise SaaS</li><li class="tag tag--lavender">AI-powered QA</li></ul>
+            <div class="project-card__footer"><a class="arrow-link" href="#quality-intelligence-platform">View Case Study<span class="visually-hidden">: Quality Intelligence Platform</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a></div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<div id="view-case-sa" hidden>
+  <section class="cs-intro" aria-labelledby="sa-title">
+    <div class="container">
+      <h1 class="cs-title reveal" id="sa-title" style="--delay:60ms"><span class="cs-title__line">SpatialAir</span> <span class="cs-title__line">Intelligence Platform</span></h1>
+      <p class="cs-lede reveal" style="--delay:120ms">A spatial platform that turns indoor air monitoring into a visual, data-driven control experience.</p>
+      <figure class="cs-frame cs-hero cs-hero--lavender reveal" style="--delay:180ms">
+        <img loading="lazy" src="assets/spatialair/hero-laptop-1400.webp"
+             srcset="assets/spatialair/hero-laptop-900.webp 900w, assets/spatialair/hero-laptop-1400.webp 1400w, assets/spatialair/hero-laptop.webp 2180w"
+             sizes="(min-width: 1440px) 1000px, (max-width: 539px) 92vw, 75vw"
+             width="2180" height="1347" decoding="async"
+             alt="SpatialAir Spatial View on a MacBook Pro: an isometric 3D floor plan with sensor and Tatama coverage circles, a device count summary, and the Memorial Hospital – East floor and room panel">
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="cs-pair qip-info reveal">
+      <section class="cs-block" aria-labelledby="sa-info-title"><h2 class="cs-h2" id="sa-info-title">Project Info</h2><ul class="tag-list" aria-label="Tags"><li class="tag tag--lavender">UX/UI</li><li class="tag tag--lavender">Web Application</li><li class="tag tag--lavender">Spatial Platform</li></ul></section>
+      <span class="cs-pair__rule" aria-hidden="true"></span>
+      <p class="qip-info__text">A spatial intelligence platform that turns indoor air monitoring into a visual, data-driven control experience across multiple buildings.</p>
+    </div>
+    <div class="cs-pair reveal">
+      <section class="cs-block" aria-labelledby="sa-problem-title">
+        <h2 class="cs-h2" id="sa-problem-title">Problem</h2>
+        <p>The existing system was complex, hard to navigate and not scalable for multi-client use.</p>
+        <ul class="cs-list">
+          <li><strong>Confusion between company, building, and model hierarchies.</strong></li>
+          <li><strong>Cognitive overload</strong> due to unclear actions.</li>
+          <li><strong>Limited scalability</strong> for multi-client expansion.</li>
+          <li>Difficult <strong>sensor placement</strong> without visual coverage feedback.</li>
+        </ul>
+      </section>
+      <span class="cs-pair__rule" aria-hidden="true"></span>
+      <section class="cs-block" aria-labelledby="sa-approach-title">
+        <h2 class="cs-h2" id="sa-approach-title">Our Approach</h2>
+        <ul class="cs-list">
+          <li>Defined a <strong>scalable spatial hierarchy</strong> to align digital navigation with real-world structure.</li>
+          <li>Identified <strong>workflow friction</strong> in action placement and multi-building management.</li>
+          <li>Reduced <strong>cognitive load</strong> by clarifying actions and simplifying navigation.</li>
+          <li>Enhanced <strong>spatial clarity</strong> through visual coverage cues and structured interaction patterns.</li>
+        </ul>
+      </section>
+    </div>
+    <div class="cs-pair reveal">
+      <section class="cs-block" aria-labelledby="sa-challenges-title">
+        <h2 class="cs-h2 cs-h2--accent" id="sa-challenges-title">Challenges</h2>
+        <ul class="cs-list">
+          <li>Derived insights through <strong>persona-based secondary research</strong> across admins and facility managers.</li>
+          <li>Balanced <strong>scalability with simplicity</strong>, ensuring multi-client and multi-building architecture without increasing cognitive complexity.</li>
+          <li>Administrators operate across <strong>distributed facilities, under operational pressure,</strong> often switching between monitoring and editing tasks.</li>
+          <li>Evolved the interface toward a <strong>futuristic spatial system</strong> while maintaining enterprise trust and clarity.</li>
+        </ul>
+      </section>
+      <span class="cs-pair__rule" aria-hidden="true"></span>
+      <section class="cs-block" aria-labelledby="sa-solutions-title">
+        <h2 class="cs-h2 cs-h2--accent" id="sa-solutions-title">Solutions</h2>
+        <ul class="cs-list">
+          <li>Introduced a <strong>structured spatial hierarchy</strong> (company → building → model) to prevent navigation confusion and improve scalability.</li>
+          <li>Enabled better spatial decision-making by <strong>surfacing coverage visualization</strong> and key building context upfront.</li>
+          <li>Simplified navigation through a clear information architecture, with <strong>prioritized actions</strong> and consistent placement of <strong>primary controls.</strong></li>
+          <li>Organized spatial tools and structure panels so users can <strong>quickly access, manage, and update buildings</strong> without disrupting workflow.</li>
+        </ul>
+      </section>
+    </div>
+    <section class="cs-section cs-section--ruled reveal" aria-labelledby="sa-screens-title">
+      <div class="cs-gallery__head"><h2 class="cs-h2" id="sa-screens-title">Designed Screens</h2></div>
+      <figure class="cs-frame cs-gallery__main">
+        <img src="assets/spatialair/designed-screens-1600.webp"
+             srcset="assets/spatialair/designed-screens-1000.webp 1000w, assets/spatialair/designed-screens-1600.webp 1600w, assets/spatialair/designed-screens.webp 2892w"
+             sizes="(min-width: 1440px) 1360px, 94vw"
+             width="2892" height="5498" loading="lazy" decoding="async"
+             alt="SpatialAir designed screens: the spatial workspace with an isometric 3D floor plan, device coverage radius and floor-by-floor device panel; the Spatial Overview accordion of customers and buildings; and the Spatial View with a contextual toolbar shown on device selection">
+      </figure>
+    </section>
+    <section class="cs-section reveal" aria-labelledby="sa-results-title">
+      <h2 class="cs-h2" id="sa-results-title">Results &amp; Impact</h2>
+      <ul class="cs-metrics">
+        <li class="cs-metric"><span class="cs-metric__value">35%</span><span class="cs-metric__label">Faster spatial setup</span></li>
+        <li class="cs-metric"><span class="cs-metric__value">40%</span><span class="cs-metric__label">Reduction in navigation errors</span></li>
+        <li class="cs-metric"><span class="cs-metric__value">45%</span><span class="cs-metric__label">Reduction in cognitive load</span></li>
+      </ul>
+    </section>
+    <nav class="cs-pager reveal" aria-label="More projects">
+      <a class="cs-pager__link cs-pager__link--prev" href="#quality-intelligence-platform">
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-l"/></svg>
+        <span class="cs-pager__title">Previous Project</span>
+        <span class="cs-pager__sub">Quality Intelligence Platform</span>
+      </a>
+      <span class="cs-pager__rule" aria-hidden="true"></span>
+      <a class="cs-pager__link cs-pager__link--next" href="#driver-led-logistics">
+        <span class="cs-pager__title">Next Project</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg>
+        <span class="cs-pager__sub">Driver-Led Logistics</span>
+      </a>
+    </nav>
+
+  </div>
+</div>
+
+<div id="view-about" hidden>
+  <section class="hero-wrap" aria-labelledby="about-title">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="about-hero">
+      <div class="about-hero__label-wrap">
+        <h1 class="eyebrow about-hero__label reveal" id="about-title"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>A little bit about me</h1>
+        <svg class="doodle a-burst" viewBox="0 0 40 36" aria-hidden="true"><path d="M9 4.5l2.6 11.2M25 6.5l-6.2 9.8M35.5 19.5l-11 4.2"/></svg>
+      </div>
+
+      <div class="about-stage">
+        <div class="about-stage__figure">
+          <svg class="about-stage__blob" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+            <path fill="currentColor" d="M66 300C22 286 0 244 8 196c8-44 30-66 46-98 20-40 40-84 96-90 40-4 60 26 88 30 44 6 78-2 110 34 34 38 30 92 34 132 4 44 2 74-22 96Z"/>
+          </svg>
+          <div class="about-stage__portrait">
+            <img loading="lazy" class="reveal" src="assets/about/tejaswini-portrait.webp" srcset="assets/about/tejaswini-portrait-640.webp 640w, assets/about/tejaswini-portrait.webp 1046w" sizes="(min-width: 1024px) 36vw, min(420px, 80vw)" width="1046" height="1247" decoding="async" alt="Portrait of Tejaswini Puri smiling, with long wavy hair and a yellow flower tucked behind her ear">
+          </div>
+        </div>
+
+        <div class="callout callout--photo reveal" style="--delay:120ms">
+          <svg class="callout__doodle" viewBox="0 0 64 52" aria-hidden="true"><g transform="rotate(-12 32 28)"><path d="M10 16h8l3.5-6h13l3.5 6h16a5 5 0 0 1 5 5v22a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V21a5 5 0 0 1 5-5Z"/><circle cx="31" cy="31" r="10.5"/><circle cx="31" cy="31" r="6.5"/><rect x="45" y="20" width="9" height="4" rx="2"/><path d="M8 12.5h7"/></g></svg>
+          <div class="callout__bubble"><p class="callout__quote">I enjoy being in front of the camera.</p></div>
+        </div>
+
+        <div class="callout callout--art reveal" style="--delay:180ms">
+          <svg class="callout__doodle" viewBox="0 0 96 64" aria-hidden="true"><g transform="rotate(-14 38 38)"><rect x="8" y="16" width="62" height="42" rx="6"/><rect x="13.5" y="21.5" width="51" height="31" rx="3"/></g><path d="M62.5 44.5 78.4 24.6a3.2 3.2 0 0 1 5 4L67.5 48.5"/><path d="M62.5 44.5 60 50.5l7.5-2"/><path d="M60.8 48.6c-1.6.4-2.4 2-1.4 3.1"/><path d="M88 9l4.5-6M89.5 15l4-1.5"/></svg>
+          <div class="callout__bubble"><p class="callout__quote">I enjoy exploring creativity through art and design.</p></div>
+        </div>
+
+        <div class="callout callout--dance reveal" style="--delay:240ms">
+          <svg class="callout__doodle" viewBox="0 0 130 150" aria-hidden="true">
+            <circle cx="62" cy="20" r="7.5"/>
+            <path d="M54.6 21.5c-1-7 3.6-9.8 8.2-9 3.4.6 5.8 2.8 6.4 5.4-4.4-1.6-10.4-.6-14.6 3.6Z" fill="currentColor"/>
+            <circle cx="54" cy="15.2" r="3.4" fill="currentColor"/>
+            <path d="M56.4 24.5v2.6"/><path d="M56.4 29h.01" stroke-width="3"/>
+            <path d="M62 27.5v4"/>
+            <path d="M54 36c4-3 12-3 16-.5"/><path d="M57.5 34.6q4.5 4.6 9 0"/><path d="M62 39.2h.01" stroke-width="3"/>
+            <path d="M54 36c-2 8-1 14 2 20M70 35.5c2 7.5 0 14.5-3 20.5"/>
+            <path d="M70 35.5c6-3.5 10-9.5 10-16.5 0-6-3-10-7-12"/>
+            <path d="M69 39.5c7-3 14.5-10.5 15-19.5.5-8-3.5-13.5-9.5-15.5"/>
+            <path d="M73 7c-2-.5-3.6-2.2-3.4-4M75.5 4.5c-1-1.8-.8-3.6.4-4.4"/>
+            <path d="M80.3 14.6l3.8-.8M80.6 18.2l3.8-.4"/>
+            <path d="M54 36c-6 2-12 5-18 7-3 1-6 .5-8-1"/>
+            <path d="M54.5 40c-6 2-11.5 5-17.5 7-3.5 1-6.5.5-9-1"/>
+            <path d="M28 42c-2-1.6-3-4.2-2-6.6 1.6.6 2.6 2.2 2.4 4.2M28 46c-1.4 0-2.2-1.6-1.4-2.6"/>
+            <path d="M55.5 56h12l.8 5H54.7Z"/><path d="M56 61c-3 4-7 6-11 6.5"/>
+            <path d="M55.5 61C46 72 30 86 16 102c8 8 24 14 42 15 16 1 32-4 46-13 6-4 10-10 12-16-12-10-32-21-47.5-27"/>
+            <path d="M16 102c-2 2.5-1.6 5.2 1 6.6C26 115 42 121 58 122c18 1 34-4 48-13 6-4 11-10 13-17 .6-2-.6-3.6-3-4"/>
+            <path d="M30 115h.01M44 119.5h.01M58 120.5h.01M72 120.5h.01M86 117.5h.01M98 113h.01M109 106h.01" stroke-width="2.5"/>
+            <path d="M57 61Q40 84 28 110M59.5 61Q48 87 42 115.5M62 61q-1 28-5 56M64.5 61q6 28 8.5 56.5M66.5 61q14 26 22.5 51M68 61q22 22 36 43"/>
+            <path d="M58 122l-.5 11M57.5 133l-5 1.6M66 122.5l2.5 9.5M68.5 132l4.2 2.8"/>
+            <path d="M55.4 129.4h4.6M66.2 129.6l4.4-1.2"/>
+            <path d="M100 30l1.2 3.6 3.6 1.2-3.6 1.2-1.2 3.6-1.2-3.6-3.6-1.2 3.6-1.2Z"/><path d="M105 36c4 0 6 3.5 4.5 6.5"/>
+          </svg>
+          <div class="callout__bubble"><p class="callout__quote">Kathak keeps me connected to movement and expression.</p></div>
+        </div>
+
+        <div class="callout callout--teach reveal" style="--delay:300ms">
+          <svg class="callout__doodle" viewBox="0 0 76 48" aria-hidden="true"><circle cx="20" cy="14" r="8.5"/><circle cx="13.2" cy="7.6" r="3" fill="currentColor"/><path d="M5 47c0-10.5 6.8-17 15-17s15 6.5 15 17"/><path d="M31 35.5c3-2.4 5.6-5 7.6-8.6"/><circle cx="56" cy="25" r="6.2"/><path d="M50.4 22.6c-1.6.4-3 1.8-3.2 3.8-.2 1.8.6 3.4 1.8 4.2M61.6 22.6c1.6.4 3 1.8 3.2 3.8.2 1.8-.6 3.4-1.8 4.2"/><path d="M51.8 21.4c2.4-2 6-2 8.4 0"/><path d="M45 47c0-7.4 4.8-11.6 11-11.6S67 39.6 67 47"/><rect x="50" y="1.5" width="20" height="10" rx="5"/><path d="M56.5 11.5l-1.2 3.8 4.2-3.8"/><path d="M55.5 6.5h.01M60 6.5h.01M64.5 6.5h.01" stroke-width="2.5"/></svg>
+          <div class="callout__bubble"><p class="callout__quote">I love teaching and learning with children.</p></div>
+        </div>
+        <svg class="doodle a-arrow1" viewBox="0 0 66 34" aria-hidden="true"><path d="M64 30C44 34 22 26 6 8"/><path d="M6 8l1 9M6 8l9 2"/></svg>
+        <svg class="doodle a-arrow2" viewBox="0 0 66 34" aria-hidden="true"><path d="M62 4C40 2 20 12 6 28"/><path d="M6 28l2-9M6 28l9-2"/></svg>
+        <svg class="doodle a-arrow3" viewBox="0 0 66 34" aria-hidden="true"><path d="M2 30c22 2 42-6 58-24"/><path d="M60 6l-9 1M60 6l-1 9"/></svg>
+        <svg class="doodle a-arrow4" viewBox="0 0 66 34" aria-hidden="true"><path d="M2 4c26-4 48 6 60 24"/><path d="M62 28l-1-9M62 28l-8-4"/></svg>
+        <svg class="doodle a-spark1" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg>
+        <svg class="doodle a-spark2" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg>
+        <svg class="doodle a-spark3" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg>
+        <svg class="doodle a-spark4" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg>
+      </div>
+    </div>
+  </section>
+  <section class="about-thinking" aria-labelledby="thinking-title">
+    <div class="container split reveal">
+      <h2 class="about-thinking__title" id="thinking-title"><span>Design</span> <span>as a way</span> <span>of thinking</span><svg class="doodle" viewBox="0 0 40 36" aria-hidden="true"><path d="M9 4.5l2.6 11.2M25 6.5l-6.2 9.8M35.5 19.5l-11 4.2"/></svg></h2>
+      <span class="split__rule" aria-hidden="true"></span>
+      <p class="split__copy">Design, for me, is a way of thinking — a structured yet creative approach to understand people, solve complex problems and create meaningful, user-centered experiences that bring clarity and impact.</p>
+    </div>
+  </section>
+  <section class="about-section" aria-labelledby="experience-title">
+    <div class="container">
+      <h2 class="accent-title reveal" id="experience-title">My Work Experience</h2>
+      <ol class="timeline reveal">
+        <li class="timeline__item">
+          <span class="timeline__node timeline__node--current" aria-hidden="true"></span>
+          <div class="timeline__main"><h3 class="timeline__role">UX Designer</h3><p class="timeline__company">Indexnine Technologies</p></div>
+          <p class="timeline__dates"><time datetime="2025-11">Oct 2025</time>&nbsp;–&nbsp;Present</p>
+        </li>
+        <li class="timeline__item">
+          <span class="timeline__node" aria-hidden="true"></span>
+          <div class="timeline__main"><h3 class="timeline__role">UI/UX Designer</h3><p class="timeline__company">Hot Fuego India Pvt Ltd</p></div>
+          <p class="timeline__dates"><time datetime="2024-04">Feb 2025</time>&nbsp;–&nbsp;<time datetime="2025-10">Oct 2025</time></p>
+        </li>
+        <li class="timeline__item">
+          <span class="timeline__node" aria-hidden="true"></span>
+          <div class="timeline__main"><h3 class="timeline__role">Junior UX Designer</h3><p class="timeline__company">Embed Studio</p></div>
+          <p class="timeline__dates"><time datetime="2023-08">Oct 2024</time>&nbsp;–&nbsp;<time datetime="2024-03">Dec 2024</time></p>
+        </li>
+        <li class="timeline__item">
+          <span class="timeline__node" aria-hidden="true"></span>
+          <div class="timeline__main"><h3 class="timeline__role">UX Design Intern</h3><p class="timeline__company">The Creative Angle</p></div>
+          <p class="timeline__dates"><time datetime="2023-05">May 2023</time>&nbsp;–&nbsp;<time datetime="2023-07">Jul 2023</time></p>
+        </li>
+      </ol>
+    </div>
+  </section>
+  <section class="about-section" aria-label="Tools and skills">
+    <div class="container toolkit reveal">
+      <div>
+        <h2 class="accent-title accent-title--sm">Tools</h2>
+        <ul class="tag-list"><li class="tag tag--soft">Figma</li><li class="tag tag--soft">Figma Make</li><li class="tag tag--soft">FigJam</li><li class="tag tag--soft">ChatGPT</li><li class="tag tag--soft">Gemini</li><li class="tag tag--soft">Claude AI</li><li class="tag tag--soft">Lovable</li></ul>
+      </div>
+      <span class="toolkit__rule" aria-hidden="true"></span>
+      <div>
+        <h2 class="accent-title accent-title--sm">Skills</h2>
+        <ul class="tag-list"><li class="tag tag--soft">User Research</li><li class="tag tag--soft">IA &amp; User Flow</li><li class="tag tag--soft">Wireframing</li><li class="tag tag--soft">Prototyping</li><li class="tag tag--soft">Design Systems</li><li class="tag tag--soft">Product Design</li></ul>
+      </div>
+    </div>
+  </section>
+  <section class="about-section" aria-labelledby="beyond-title">
+    <div class="container">
+      <div class="split reveal">
+        <h2 class="accent-title" id="beyond-title">Beyond Work</h2>
+        <span class="split__rule" aria-hidden="true"></span>
+        <div class="split__copy">
+          <p>Outside of design, I enjoy expressing my creative side through digital art, photography and Kathak. I love being in front of the camera, capturing little moments, and exploring new places. I also enjoy teaching children, staying active and finding inspiration in everyday experiences.</p>
+        </div>
+      </div>
+      <div class="life-grid reveal">
+        <figure><img src="assets/img/a-creamy-vegetable-pasta-with-garlic-bre.webp" width="400" height="360" alt="A creamy vegetable pasta with garlic bread at a cosy cafe table" loading="lazy" decoding="async"></figure>
+        <figure><img src="assets/img/tejaswini-smiling-with-an-award-standing.webp" width="400" height="360" alt="Tejaswini smiling with an award, standing in front of a bronze school relief" loading="lazy" decoding="async"></figure>
+        <figure><img src="assets/img/tejaswini-with-a-class-of-smiling-childr.webp" width="400" height="360" alt="Tejaswini with a class of smiling children holding up their colourful drawings" loading="lazy" decoding="async"></figure>
+        <figure><img src="assets/img/the-book-kunti-by-koral-dasgupta-beside.webp" width="400" height="360" alt="The book Kunti by Koral Dasgupta beside a lit candle" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+  </section>
+  <section class="connect" aria-labelledby="connect-title">
+    <svg class="connect__wave" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="currentColor" d="M1440 0c-120 60-210 150-330 190-170 56-330-10-520 30C410 258 250 330 0 300v100h1440Z"/>
+      <path fill="#EDE9FE" opacity=".55" d="M0 360c260-40 470 20 720-10s470-90 720-50v100H0Z"/>
+    </svg>
+    <div class="container">
+      <h2 class="overline reveal" id="connect-title">Let’s work together</h2>
+      <a class="contact__email contact__email--md reveal" href="mailto:tejaswini.puri@gmail.com">tejaswini.puri<wbr><span class="at">@</span>gmail.com</a>
+      <div class="contact__meta reveal">
+        <p class="connect__line"><span class="contact__name">Tejaswini Puri</span><span class="connect__sep" aria-hidden="true"></span><span>Pune, India</span></p>
+        <div style="display:flex;gap:24px;flex-wrap:wrap;justify-content:center">
+          <a class="social-link" href="https://www.linkedin.com/in/tejaswini-puri-202115201" target="_blank" rel="noopener noreferrer">
+          <span class="social-link__badge" aria-hidden="true"><svg><use href="#i-linkedin"/></svg></span>LinkedIn<span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+          <a class="social-link" href="assets/Tejaswini-Puri-Resume.pdf" target="_blank" rel="noopener"><svg class="social-link__logo" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><use href="#i-arrow-ur"/></svg>Resume<span class="visually-hidden"> (PDF, opens in a new tab)</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+  <!-- ===================== 4. WHAT'S NEXT ===================== -->
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <h2 class="overline reveal" id="contact-title">Let’s work together</h2>
+      <a class="contact__email reveal" href="mailto:tejaswini.puri@gmail.com">tejaswini.puri<wbr><span class="at">@</span>gmail.com</a>
+      <div class="contact__meta reveal">
+        <div class="contact__id">
+          <p class="contact__name">Tejaswini Puri</p>
+          <p class="contact__location">Pune, India</p>
+        </div>
+        <div style="display:flex;gap:24px;flex-wrap:wrap;justify-content:center">
+          <a class="social-link" href="https://www.linkedin.com/in/tejaswini-puri-202115201" target="_blank" rel="noopener noreferrer">
+          <svg class="social-link__logo" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn<span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+          <a class="social-link" href="assets/Tejaswini-Puri-Resume.pdf" target="_blank" rel="noopener"><svg class="social-link__logo" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><use href="#i-arrow-ur"/></svg>Resume<span class="visually-hidden"> (PDF, opens in a new tab)</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===================== 5. FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container site-footer__inner">© <span data-year>2026</span> Tejaswini Puri</div>
+</footer>
+
+<script src="main.js"></script>
+<script>
+/* View routing: case-study hashes show their view; any other hash shows the home page. */
+(function(){
+  var views={"driver-led-logistics":["view-case","Driver-Led Logistics — Tejaswini Puri"],"ai-twin-social-platform":["view-case-ai","AI Twin Social Platform — Tejaswini Puri"],"quality-intelligence-platform":["view-case-qip","Quality Intelligence Platform — Tejaswini Puri"],"all-work":["view-work","Work — Tejaswini Puri"],"about":["view-about","About — Tejaswini Puri"],"spatialair-intelligence-platform":["view-case-sa","SpatialAir Intelligence Platform — Tejaswini Puri"]};
+  var home=document.getElementById("view-home"),t0=document.title;
+  function route(scroll){
+    var key=location.hash.slice(1),on=views[key]||null;
+    home.hidden=!!on;
+    Object.keys(views).forEach(function(k){document.getElementById(views[k][0]).hidden=(k!==key);});
+    document.title=on?on[1]:t0;
+    [["all-work"],["about"]].forEach(function(p){document.querySelectorAll('.nav-link[href="#'+p[0]+'"]').forEach(function(a){if(key===p[0])a.setAttribute("aria-current","true");else a.removeAttribute("aria-current");});});
+    var ct=document.getElementById("contact");if(ct)ct.hidden=(key==="about");
+    if(on){window.scrollTo({top:0,behavior:"instant"});return;}
+    if(scroll){var el=key&&document.getElementById(key);
+      if(el)el.scrollIntoView();else window.scrollTo({top:0,behavior:"instant"});}
+  }
+  window.addEventListener("hashchange",function(){route(true);});
+  var brand=document.querySelector(".brand");
+  if(brand)brand.addEventListener("click",function(){if(home.hidden)location.hash="top";});
+  route(false);
+})();
+</script>
+<script>
+/* Hero photo strip: on touch, a tap lifts and wiggles the card, then it settles */
+(function () {
+  var strip = document.querySelector('.hero__collage');
+  if (!strip) return;
+  strip.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse') return;
+    var card = e.target.closest('.polaroid');
+    if (!card) return;
+    strip.querySelectorAll('.polaroid.is-lifted').forEach(function (c) { if (c !== card) c.classList.remove('is-lifted'); });
+    card.classList.remove('is-lifted'); void card.offsetWidth; card.classList.add('is-lifted');
+    clearTimeout(card._liftTimer);
+    card._liftTimer = setTimeout(function () { card.classList.remove('is-lifted'); }, 1400);
+  });
+})();
+</script>
+</body>
+</html>
